@@ -1,1 +1,0 @@
-ToDoList is a simple app that creates a to do list.
